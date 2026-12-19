@@ -2,6 +2,9 @@
 
 [Problem link](https://leetcode.com/problems/reverse-linked-list/)
 
+## Problem
+Given the head of a singly linked list, reverse the order of the nodes and return the head of the reversed list.
+
 ## Approach
 Visit each node and point its next link to the node before it.
 

@@ -2,6 +2,9 @@
 
 [Problem link](https://leetcode.com/problems/merge-two-sorted-lists/)
 
+## Problem
+Given the heads of two linked lists that are already sorted in increasing order, join them into a single sorted linked list and return its head.
+
 ## Approach
 Compare the first node of both lists and attach the smaller one. Attach what is left at the end.
 

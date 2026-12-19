@@ -2,6 +2,9 @@
 
 [Problem link](https://leetcode.com/problems/valid-parentheses/)
 
+## Problem
+Given a string containing the bracket characters (), [] and {}, decide whether every bracket is closed by a bracket of the same type and in the correct order.
+
 ## Approach
 Put every opening bracket on a stack. A closing bracket must match the last one put in.
 

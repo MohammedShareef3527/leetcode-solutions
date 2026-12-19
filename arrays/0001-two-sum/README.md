@@ -2,6 +2,9 @@
 
 [Problem link](https://leetcode.com/problems/two-sum/)
 
+## Problem
+Given an array of integers and a target value, return the positions of the two numbers that add up to the target. Each input has exactly one answer, and the same element may not be used twice.
+
 ## Approach
 Check every pair of numbers. When a pair adds up to the target, return both positions.
 

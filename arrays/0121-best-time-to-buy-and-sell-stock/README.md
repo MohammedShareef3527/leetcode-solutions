@@ -2,6 +2,9 @@
 
 [Problem link](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
 
+## Problem
+Given an array where each value is the price of a stock on one day, find the largest profit obtainable by buying on one day and selling on a later day. If no profit is possible, return 0.
+
 ## Approach
 Walk through the prices once. Keep the cheapest price seen and the biggest profit seen.
 

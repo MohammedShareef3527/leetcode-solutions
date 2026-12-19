@@ -2,6 +2,9 @@
 
 [Problem link](https://leetcode.com/problems/valid-anagram/)
 
+## Problem
+Given two strings, decide whether the second is an anagram of the first, that is, whether both contain exactly the same letters with the same counts.
+
 ## Approach
 Keep 26 counters. Add for each letter in the first word and subtract for each letter in the second.
 

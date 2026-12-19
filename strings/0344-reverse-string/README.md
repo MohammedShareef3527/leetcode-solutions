@@ -2,6 +2,9 @@
 
 [Problem link](https://leetcode.com/problems/reverse-string/)
 
+## Problem
+Given a character array holding a string, reverse it in place without allocating a second array.
+
 ## Approach
 Use two pointers, one at the start and one at the end. Swap, then move both inward.
 
